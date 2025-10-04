@@ -1,3 +1,3 @@
-module github.com/onboard-inc/ldconfig
+module github.com/dottedmag/ldconfig
 
 go 1.25.1
